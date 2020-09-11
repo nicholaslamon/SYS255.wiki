@@ -1,0 +1,1 @@
+This weeks lab is about setting up our own domain and hosting our own server/services. If I'm being 100% honest with myself, never in my dreams would I have thought that I'd be setting up a domain this soon in my cybersec path. I know it's nerdy, but it feels so cool to have my own domain established.
