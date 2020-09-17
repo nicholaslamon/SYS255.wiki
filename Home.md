@@ -4,3 +4,7 @@ This is a wiki for me, Nick Lamon, to leave information from my SYS255 - Sys Adm
 
 Enjoy 👍
 
+
+Map of my Domain:
+
+https://drive.google.com/file/d/15XfQpBpnyZwA0mOYhaiFoIYhgtLj-jbw/view?usp=sharing
