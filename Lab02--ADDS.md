@@ -7,4 +7,4 @@ Once all of that was established, I promoted the Server to my primary domain con
 Once all of that was done, I was done! :) 
 Here's a few powershell lines to show all of the connections:
 
-![send it](https://github.com/nicholaslamon/SYS255/issues/1#issue-699680811)
+![domain connections](https://user-images.githubusercontent.com/70776282/93418667-e336ba00-f878-11ea-8beb-d6e4d4db4649.png)
