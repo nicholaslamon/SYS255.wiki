@@ -5,6 +5,6 @@ Setting up the domain wasn't that difficult. Initially, I setup my Windows Serve
 Once all of that was established, I promoted the Server to my primary domain controller and set the domain name to nicholas.local. Once the server was set as the primary controller, I was able to link a window VM to my server and assign it an IP address within the domain. After doing that, I set up 2 accounts on a windows VM, one was a regular account while the other was an admin.
 
 Once all of that was done, I was done! :) 
-Here's a few powershell lines t show all of the connections:
+Here's a few powershell lines to show all of the connections:
 
-![](https://github.com/nicholaslamon/SYS255/issues/1#issue-699680811)
+![send it](https://github.com/nicholaslamon/SYS255/issues/1#issue-699680811)
