@@ -16,3 +16,12 @@ That will show the last 10 commands run and to clear the file, you use:
 `history -c`
 
 ![bash_history](https://user-images.githubusercontent.com/70776282/94050865-d4826280-fda4-11ea-8e48-5605c07c1715.png)
+
+
+Some interesting commands in Linux that I found are:
+
+Run the command `yum -y install sl` and now when you misstype "ls" to view the contents of a folder, you get a nicer output :)
+
+Linux also comes default with the command `factor n` where n is any number. It will display all of the factors of that number :)
+
+And lastly, if you do `yum install cmatrix`, and run `cmatrix`, your terminal will look like it is straight out of the matrix :)
