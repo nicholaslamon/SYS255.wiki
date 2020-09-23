@@ -5,3 +5,12 @@ I don't have a lot of experience with Linux at the current moment in time (fall 
 I appreciate this lab a lot because a lot of the work we did was out of the CentOS terminal which is something that I hadn't previously used a lot. Setting up directories (mkdir...) or moving through already established directories (cd...) was good to learn.
 
 Also, I did not know that Powershell had a SSH built right into it, which seems like a super important tool to be familiar with in order to work on a remote desktop in a work environment. 
+![ssh](https://user-images.githubusercontent.com/70776282/94050528-62aa1900-fda4-11ea-8bb2-920ef4cdef78.png)
+
+Another super useful concept to understand was that of the .bash_history file. I think that on a network in a work environment, it might be useful to dump and query those files just to make sure that commands aren't being run that shouldn't be running. The command to see what is in the bash history is:
+
+`history | head -n 10`
+
+That will show the last 10 commands run and to clear the file, you use:
+
+`history -c`
