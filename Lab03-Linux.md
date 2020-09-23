@@ -14,3 +14,5 @@ Another super useful concept to understand was that of the .bash_history file. I
 That will show the last 10 commands run and to clear the file, you use:
 
 `history -c`
+
+![bash_history](https://user-images.githubusercontent.com/70776282/94050865-d4826280-fda4-11ea-8e48-5605c07c1715.png)
