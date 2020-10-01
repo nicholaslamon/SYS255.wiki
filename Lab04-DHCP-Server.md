@@ -4,3 +4,7 @@ So this week we set up and configured the DHCP server for our domains. This serv
 
 After setting up DHCP and configuring it, I checked the status of the config:
 
+![dhcp status](https://user-images.githubusercontent.com/70776282/94867578-7fcb9100-040f-11eb-9212-40e7055e8ab0.png)
+
+Once all was looking good, I enabled DHCP to be active all the time, so that even when the machines restart, it will still be running and be able to assign IP address to devices.
+
