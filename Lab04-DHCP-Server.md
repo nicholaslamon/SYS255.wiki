@@ -8,3 +8,6 @@ After setting up DHCP and configuring it, I checked the status of the config:
 
 Once all was looking good, I enabled DHCP to be active all the time, so that even when the machines restart, it will still be running and be able to assign IP address to devices.
 
+![perm dhcp](https://user-images.githubusercontent.com/70776282/94867822-f5cff800-040f-11eb-959a-d70e655bbfa5.png)
+
+After it was set up to run permanently, I went to my workstation and removed the static IP and let DHCP assign it's own IP.
