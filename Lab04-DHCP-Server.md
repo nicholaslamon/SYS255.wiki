@@ -1,0 +1,1 @@
+So this week we set up and configured the DHCP server for our domains. This server was hosted from our Linux CentOS machine and is functioning at 100% The DHCP server is configured to automatically set IP address to hosts that join the domain. To start this whole process, I had to install DCHP onto my CentOS box and configure it. I did this by running the following command.
