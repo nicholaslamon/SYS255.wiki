@@ -4,6 +4,6 @@ The Linux Domain joining process is as follows:
 
 Running the command: `sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
 
-And then running the following command: `realm join --user=[your-domain-admin-username]@[yourdomain.loca] [yourdomain.loca]`
+And then running the following command: `realm join --user=[your-domain-admin-username]@[yourdomain.local] [yourdomain.local]`
 
 Once that is done, the Apache server was attached to our domain and I messed around a bit with the welcome page of the server by adding/removing files in the directory attached to the server.
