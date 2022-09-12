@@ -8,5 +8,3 @@ Enjoy 👍
 Map of my Domain:
 
 https://drive.google.com/file/d/15XfQpBpnyZwA0mOYhaiFoIYhgtLj-jbw/view?usp=sharing
-
-![minimal-mountains](https://user-images.githubusercontent.com/70776282/189158792-517da769-e307-403e-8458-7a7dc7a48bed.jpg)
